@@ -28,19 +28,19 @@ canvas {
 }
 
 .header2 {
-  font-family: 'Ubuntu Mono', monospace;
+  font-family: 'Iosevka Web', monospace;
   font-size: 1.4vw;
   color: #ffffff;
 }
 
 .header3 {
-  font-family: 'Ubuntu Mono', monospace;
+  font-family: 'Iosevka Web', monospace;
   font-size: 2.2vw;
   color: #ffffff;
 }
 
 .link1 {
-  font-family: 'Ubuntu Mono', monospace;
+  font-family: 'Iosevka Web', monospace;
   font-size: 2.8vw;
   margin: 0px 5px 0px 5px;
   transition: 0.5s;
